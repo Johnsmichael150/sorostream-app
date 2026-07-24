@@ -1,4 +1,4 @@
-import{W as u}from"./WalletConnect-DtOkL7mY.js";import"./index-D6UiXB3w.js";import"./iframe-DKNb-fuh.js";import"./i18n-BmxB8-Ju.js";import"./SettingsContext-CWn3E9Z_.js";import"./CopyButton-r_UQv7Ri.js";import"./WalletContext-DaQYO3Kz.js";const W={title:"UI/WalletConnect",component:u},e={args:{onConnect:()=>{}}},r={args:{onConnect:()=>{}}},o={args:{onConnect:()=>{}}};var n,t,a;e.parameters={...e.parameters,docs:{...(n=e.parameters)==null?void 0:n.docs,source:{originalSource:`{
+import{W as u}from"./WalletConnect-LFAkG3Lb.js";import"./index-D6UiXB3w.js";import"./iframe-2TBB_43U.js";import"./i18n-BmxB8-Ju.js";import"./SettingsContext-CWn3E9Z_.js";import"./CopyButton-r_UQv7Ri.js";import"./WalletContext-DaQYO3Kz.js";const W={title:"UI/WalletConnect",component:u},e={args:{onConnect:()=>{}}},r={args:{onConnect:()=>{}}},o={args:{onConnect:()=>{}}};var n,t,a;e.parameters={...e.parameters,docs:{...(n=e.parameters)==null?void 0:n.docs,source:{originalSource:`{
   args: {
     onConnect: () => undefined
   }
